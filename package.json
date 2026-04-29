@@ -1,0 +1,24 @@
+{
+  "name": "short-poll",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/r0deo/Short-poll.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/r0deo/Short-poll/issues"
+  },
+  "homepage": "https://github.com/r0deo/Short-poll#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
